@@ -1,4 +1,4 @@
-# Self-Hosted Chat
+# Self-Hosted DataChat
 
 A private, self-hosted chat web app. Runs entirely in Docker — nothing else needs
 to be installed on your machine.
